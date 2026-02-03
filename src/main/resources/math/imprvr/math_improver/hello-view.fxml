@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<TabPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="800.0" prefWidth="1200.0" tabClosingPolicy="UNAVAILABLE" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="math.imprvr.math_improver.math.HelloController">
+  <tabs>
+    <Tab text="Virtual_Bin">
+      <content>
+        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="800.0" prefWidth="1200.0">
+               <children>
+                  <ImageView fitHeight="800.0" fitWidth="1200.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@img_bg.jpg" />
+                     </image></ImageView>
+                  <Label fx:id="lable" layoutX="102.0" layoutY="497.0" prefHeight="46.0" prefWidth="1004.0" textFill="#ff0000">
+                     <font>
+                        <Font size="30.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="exmpl" layoutX="489.0" layoutY="228.0" textFill="WHITE">
+                     <font>
+                        <Font size="32.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="answer" alignment="CENTER" layoutX="524.0" layoutY="276.0" prefHeight="45.0" prefWidth="179.0" style="-fx-background-color: grey; -fx-border-color: white; -fx-border-width: 3px; -fx-border-radius: 15px; -fx-background-radius: 15px;">
+                     <font>
+                        <Font name="Bodoni MT" size="35.0" />
+                     </font>
+                  </TextField>
+                  <Button fx:id="btn_clck" layoutX="718.0" layoutY="275.0" mnemonicParsing="false" onMouseClicked="#checkRezult" prefHeight="80.0" prefWidth="138.0" style="-fx-background-radius: 12px;" text="--&gt;" textFill="WHITE" textOverrun="CENTER_ELLIPSIS" wrapText="true" />
+               </children></AnchorPane>
+      </content>
+    </Tab>
+    <Tab text="History">
+      <content>
+        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="750.0" prefWidth="1200.0">
+               <children>
+                  <Button layoutX="20.0" layoutY="19.0" mnemonicParsing="false" onMouseClicked="#renew" prefHeight="74.0" prefWidth="362.0" style="-fx-background-color: purple; -fx-background-radius: 15px;" text="Оновити">
+                     <font>
+                        <Font size="30.0" />
+                     </font>
+                  </Button>
+                  <Label fx:id="success" layoutX="29.0" layoutY="207.0" textFill="#049138">
+                     <font>
+                        <Font size="24.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="failed" layoutX="25.0" layoutY="122.0" textFill="RED">
+                     <font>
+                        <Font size="24.0" />
+                     </font>
+                  </Label>
+                  <TableView fx:id="table" layoutX="455.0" layoutY="14.0" prefHeight="723.0" prefWidth="740.0" style="-fx-border-radius: 15px;">
+                    <columns>
+                      <TableColumn fx:id="ky" prefWidth="388.800048828125" text="Вираз" />
+                      <TableColumn fx:id="kx" minWidth="0.0" prefWidth="351.20001220703125" text="Відповідь" />
+                    </columns>
+                  </TableView>
+               </children></AnchorPane>
+      </content>
+    </Tab>
+  </tabs>
+</TabPane>
